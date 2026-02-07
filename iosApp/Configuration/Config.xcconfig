@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=RickAndMorty_Project_My_Tutorial
+PRODUCT_BUNDLE_IDENTIFIER=com.example.rickandmorty_project_my_tutorial.RickAndMorty_Project_My_Tutorial$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
