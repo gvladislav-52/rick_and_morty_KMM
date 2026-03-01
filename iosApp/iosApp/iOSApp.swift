@@ -38,6 +38,7 @@ class ObservableCharacterStore: ObservableObject {
         sideEffectWatcher = store.watchSideEffect().watch { [weak self] effect in
             self?.sideEffect = effect
         }
+        store.dispatch(action: CharacterAction.Load(force: false))
     }
 
     func dispatch(_ action: CharacterAction) {
